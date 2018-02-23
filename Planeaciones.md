@@ -6,3 +6,10 @@ Nuestra propuesta es crear un sistema de alarmas silenciosas, estas consisten en
 
 ¿Como las extensiones  impactan los casos de uso?
 Afectan el caso de uso del propietario, ya que este tendrá una nueva funcionalidad en sus dispositivos
+
+
+Planeación 2
+
+Diseñar el msg que sale de la entidad fisica
+
+
