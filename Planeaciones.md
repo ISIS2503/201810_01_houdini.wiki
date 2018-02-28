@@ -12,4 +12,23 @@ Planeación 2
 
 Diseñar el msg que sale de la entidad fisica
 
+1.El mensaje que saldrá de la entidad fisica seá:
+0 si se presenta una apertura sospechosa
+1 si se presenta una apertura no permitida
+2 si se presenta puerta abierta 
+
+Diseñar las URI's de MQTT
+
+para la seguridad privada
+
+alertas/unidadResidencial/residencias#
+
+para el propietario
+
+alertas/unidadResidencial/residencia
+
+Se corrigio los CU y modelo conceptual
+
+
+
 
